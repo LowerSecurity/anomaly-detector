@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ML artifacts
+artifacts/
+*.h5
+*.keras
+
+# Data
+data/*.csv
+data/*.log
+
+# OS / Editor
+.vscode/
